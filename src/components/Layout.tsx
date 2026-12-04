@@ -8,7 +8,7 @@ import { recordVisit, getCookieConsent } from '../lib/analytics';
 import { syncGaConsent, trackPageView } from '../lib/gtag';
 import { useSmoothScroll } from '../lib/motion';
 
-const PUBLIC_PATHS = ['/', '/services', '/products', '/solutions', '/about', '/team', '/contact'];
+const PUBLIC_PATHS = ['/', '/services', '/products', '/solutions', '/about', '/team', '/contact', '/privacy'];
 
 export default function Layout({ children }: { children: ReactNode }) {
   const location = useLocation();

@@ -43,9 +43,20 @@
           "@type": "PostalAddress",
           "addressLocality": "Chennai",
           "addressRegion": "Tamil Nadu",
+          "postalCode": "600001",
           "addressCountry": "IN"
         },
-        "areaServed": ["IN", "Worldwide"],
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 13.0827,
+          "longitude": 80.2707
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Chennai" },
+          { "@type": "State", "name": "Tamil Nadu" },
+          { "@type": "Country", "name": "India" },
+          { "@type": "Place", "name": "Worldwide" }
+        ],
         "sameAs": ["https://linkedin.com/company/kineticbay"],
         "knowsAbout": [
           "AI & Automation",
@@ -54,7 +65,22 @@
           "Industrial IoT",
           "HRMS, VMS, PMS, CRM and Attendance software"
         ],
-        "description": "Chennai-headquartered technology company building custom software, AI, cloud and IoT systems aligned with the UN Sustainable Development Goals."
+        "description": "Chennai-headquartered technology company building custom software, AI, cloud and IoT systems aligned with the UN Sustainable Development Goals.",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Services and products",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI & Automation", "url": "https://kineticbay.in/services/ai-automation" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Digital Engineering", "url": "https://kineticbay.in/services/digital-engineering" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cybersecurity & Cloud", "url": "https://kineticbay.in/services/cybersecurity-cloud" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Industrial IoT", "url": "https://kineticbay.in/services/iot" } },
+            { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Kinetic HRMS", "applicationCategory": "BusinessApplication", "url": "https://kineticbay.in/products/hrms" } },
+            { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Kinetic VMS", "applicationCategory": "SecurityApplication", "url": "https://kineticbay.in/products/vms" } },
+            { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Kinetic PMS", "applicationCategory": "BusinessApplication", "url": "https://kineticbay.in/products/pms" } },
+            { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Kinetic CRM", "applicationCategory": "BusinessApplication", "url": "https://kineticbay.in/products/crm" } },
+            { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Kinetic Attendance", "applicationCategory": "BusinessApplication", "url": "https://kineticbay.in/products/attendance" } }
+          ]
+        }
       }
     </script>
 

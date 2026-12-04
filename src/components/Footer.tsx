@@ -61,7 +61,10 @@ export default function Footer() {
         <div className="current-mark my-8" />
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-text-secondary/60">© {new Date().getFullYear()} Kinetic Bay. All rights reserved.</p>
-          <p className="text-xs text-text-secondary/50">Built for impact. Aligned with the SDGs.</p>
+          <div className="flex items-center gap-4">
+            <Link to="/privacy" className="text-xs text-text-secondary/60 hover:text-primary transition-colors">Privacy Policy</Link>
+            <p className="text-xs text-text-secondary/50">Built for impact. Aligned with the SDGs.</p>
+          </div>
         </div>
       </div>
     </footer>

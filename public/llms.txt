@@ -4,7 +4,7 @@
 
 Kinetic Bay designs and engineers technology around how an organisation actually works, rather than forcing the organisation to fit the software. Work spans four engineering pillars plus five ready-to-deploy products, all customisable. Delivery is aligned with the UN Sustainable Development Goals.
 
-- Founded and headquartered in Chennai, Tamil Nadu, India
+- Founded and headquartered in Chennai, Tamil Nadu, India (approx. 13.0827 N, 80.2707 E)
 - Serves clients across India and internationally, remote-first with on-site visits when needed
 - 40+ projects delivered, 99% success rate
 - Contact: kineticbay@gmail.com | https://kineticbay.in/contact
@@ -32,6 +32,7 @@ Kinetic Bay designs and engineers technology around how an organisation actually
 - [Solutions](https://kineticbay.in/solutions): The five-step delivery process — Discover, Design, Build, Deploy, Evolve — and engagement models.
 - [Team](https://kineticbay.in/team): The engineers, designers and strategists behind the work.
 - [Contact](https://kineticbay.in/contact): Book a free consultation or request a product demo.
+- [Privacy Policy](https://kineticbay.in/privacy): What data Kinetic Bay collects, how it is used, and your rights under India's DPDP Act 2023 and the GDPR.
 
 ## Frequently asked questions
 

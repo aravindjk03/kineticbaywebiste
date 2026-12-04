@@ -12,6 +12,7 @@ const Solutions = lazy(() => import('./pages/Solutions'));
 const About = lazy(() => import('./pages/About'));
 const Team = lazy(() => import('./pages/Team'));
 const Contact = lazy(() => import('./pages/Contact'));
+const Privacy = lazy(() => import('./pages/Privacy'));
 const DynamicCMSEntry = lazy(() => import('./pages/InternalCMS/DynamicCMSEntry'));
 
 function ScrollManager() {
@@ -54,6 +55,7 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/team" element={<Team />} />
             <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy" element={<Privacy />} />
             {/* Obfuscated non-obvious CMS entry route dynamically resolved by the server */}
             <Route path="/:cmsRoute" element={<DynamicCMSEntry />} />
             <Route path="*" element={<DynamicCMSEntry />} />

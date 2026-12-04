@@ -76,6 +76,10 @@ const PAGES = {
     'Meet the Team Behind Kinetic Bay Software | Chennai',
     'A cross-functional collective of engineers, designers and strategists, mentored by experience and driven by a sustainable, safer, hands-on digital future.',
   ],
+  '/privacy': [
+    'Privacy Policy | Kinetic Bay, Chennai',
+    'How Kinetic Bay collects, uses and protects your personal information, your rights under India\u2019s DPDP Act 2023 and the GDPR, and how to contact us about them.',
+  ],
   '/contact': [
     'Contact Kinetic Bay | Book a Free Consultation Today',
     'Tell us about your challenge. Free discovery call, NDA on request and a reply within 24 hours from the Kinetic Bay team in Chennai, serving all of India.',
@@ -84,7 +88,7 @@ const PAGES = {
 
 const BREADCRUMB_LABELS = {
   '/about': 'About', '/services': 'Services', '/products': 'Products',
-  '/solutions': 'Solutions', '/team': 'Team', '/contact': 'Contact',
+  '/solutions': 'Solutions', '/team': 'Team', '/contact': 'Contact', '/privacy': 'Privacy Policy',
   '/services/ai-automation': 'AI & Automation',
   '/services/digital-engineering': 'Digital Engineering',
   '/services/cybersecurity-cloud': 'Cybersecurity & Cloud',
@@ -141,6 +145,7 @@ const SITEMAP_RULES = [
   [/^\/contact$/, '0.9', 'monthly'],
   [/^\/(services|products)\/[^/]+$/, '0.8', 'monthly'],
   [/^\/(about|solutions)$/, '0.7', 'monthly'],
+  [/^\/privacy$/, '0.3', 'yearly'],
 ];
 
 export function sitemapXml() {
