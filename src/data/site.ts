@@ -15,6 +15,8 @@ export const brand = {
   email: 'Kineticbay@gmail.com',
   linkedin: 'https://linkedin.com/company/kineticbay',
   city: 'Chennai, Tamil Nadu, India',
+  // Google Business Profile listing (CID), where visitors read and leave reviews
+  googleReviews: 'https://www.google.com/maps?cid=12271229242562128914',
 };
 
 /* ─── HERO ─────────────────────────────────────────────── */
@@ -312,6 +314,26 @@ export const products: Product[] = [
     ideal: 'Factories, retail chains, hospitals, schools, security agencies and field-force teams.',
     seoTitle: 'Biometric & Face Attendance System | Kinetic Attendance',
     seoDescription: 'Face recognition, biometric, RFID and GPS attendance that syncs straight into payroll. Accurate, dispute-free time tracking for every location you run.',
+  },
+  {
+    slug: 'vidyabay',
+    icon: GraduationCap,
+    short: 'VidyaBay',
+    name: 'VidyaBay',
+    full: 'School ERP & Campus Management System',
+    tagline: 'One system for the whole school.',
+    body: 'Running a school means juggling admissions, attendance, fees, exams and a hundred parent messages, usually across registers, spreadsheets and WhatsApp. VidyaBay brings every one of those into a single system, so your staff spend their time teaching instead of chasing paperwork.',
+    features: [
+      'Admissions and enquiry management, from first enquiry to enrolment',
+      'Student records, class and section allocation, and digital attendance',
+      'Fee structures, online payment collection, receipts and dues tracking',
+      'Examinations, marks entry, grading and automated report cards',
+      'Timetable, substitutions and academic calendar planning',
+      'Parent and student app with notices, homework, results and alerts',
+    ],
+    ideal: 'Schools, CBSE and State Board institutions, matriculation schools, pre-schools, colleges and multi-campus education groups.',
+    seoTitle: 'School ERP Software in India | VidyaBay by Kinetic Bay',
+    seoDescription: 'VidyaBay school ERP: admissions, attendance, fees with online payments, exams, report cards and a parent app in one system. Book a free demo for your school.',
   },
 ];
 

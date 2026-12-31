@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, Linkedin, MapPin } from 'lucide-react';
+import { Mail, Linkedin, MapPin, Star } from 'lucide-react';
 import { brand, pillars, products } from '../data/site';
 
 const company = [
@@ -48,6 +48,7 @@ export default function Footer() {
             <ul className="space-y-3 text-[14px]">
               <li><a href={brand.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-text-secondary hover:text-primary transition-colors"><Linkedin className="w-4 h-4 text-primary/70" />LinkedIn</a></li>
               <li><a href={`mailto:${brand.email}`} className="flex items-center gap-2.5 text-text-secondary hover:text-primary transition-colors break-all"><Mail className="w-4 h-4 text-primary/70 shrink-0" />{brand.email}</a></li>
+              <li><a href={brand.googleReviews} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-text-secondary hover:text-primary transition-colors"><Star className="w-4 h-4 text-primary/70 shrink-0" />Reviews on Google</a></li>
               <li className="flex items-center gap-2.5 text-text-secondary"><MapPin className="w-4 h-4 text-primary/70 shrink-0" />Chennai, India</li>
             </ul>
           </div>

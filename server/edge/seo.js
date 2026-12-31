@@ -68,6 +68,10 @@ const PAGES = {
     'Biometric & Face Attendance System | Kinetic Attendance',
     'Face recognition, biometric, RFID and GPS attendance that syncs straight into payroll. Accurate, dispute-free time tracking for every location you run.',
   ],
+  '/products/vidyabay': [
+    'School ERP Software in India | VidyaBay by Kinetic Bay',
+    'VidyaBay school ERP: admissions, attendance, fees with online payments, exams, report cards and a parent app in one system. Book a free demo for your school.',
+  ],
   '/solutions': [
     'How We Work: Our Software Delivery Process | Kinetic Bay',
     'A clear five-step journey: Discover, Design, Build, Deploy and Evolve, plus flexible engagement models and a technology partner that stays after launch.',
@@ -95,7 +99,7 @@ const BREADCRUMB_LABELS = {
   '/services/iot': 'Industrial IoT',
   '/products/hrms': 'Kinetic HRMS', '/products/vms': 'Kinetic VMS',
   '/products/pms': 'Kinetic PMS', '/products/crm': 'Kinetic CRM',
-  '/products/attendance': 'Kinetic Attendance',
+  '/products/attendance': 'Kinetic Attendance', '/products/vidyabay': 'VidyaBay',
 };
 
 /* ─── Answer-engine content ───────────────────────────────
@@ -126,6 +130,7 @@ const PRODUCT_CATEGORIES = {
   '/products/pms': 'BusinessApplication',
   '/products/crm': 'BusinessApplication',
   '/products/attendance': 'BusinessApplication',
+  '/products/vidyabay': 'BusinessApplication',
 };
 
 /* ─── Builders ────────────────────────────────────────── */

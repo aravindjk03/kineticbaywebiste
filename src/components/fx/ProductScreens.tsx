@@ -151,10 +151,31 @@ export function AttendanceScreen() {
   );
 }
 
+export function VidyaBayScreen() {
+  return (
+    <Chrome title="School overview">
+      <div className="grid grid-cols-3 gap-1.5">
+        <Stat label="Students" value="1,860" /><Stat label="Attendance" value="94%" /><Stat label="Fees due" value="12%" />
+      </div>
+      <div className="flex-1 rounded-md bg-white/[0.03] border border-white/5 p-2 flex items-end gap-1">
+        {[62, 70, 58, 76, 84, 72, 88, 80, 91, 86, 94, 90].map((h, i) => (
+          <span key={i} className="flex-1 rounded-t bg-gradient-to-t from-primary-dark to-primary" style={{ height: `${h}%`, opacity: 0.45 + i * 0.045 }} />
+        ))}
+      </div>
+      <div className="grid grid-cols-2 gap-1.5">
+        {['Class X-A · Period 3', 'Report cards · ready'].map((t) => (
+          <div key={t} className="rounded-md bg-white/[0.04] px-2 py-1.5 text-text-secondary text-[8px]">{t}</div>
+        ))}
+      </div>
+    </Chrome>
+  );
+}
+
 export const screens: Record<string, () => JSX.Element> = {
   hrms: HrmsScreen,
   vms: VmsScreen,
   pms: PmsScreen,
   crm: CrmScreen,
   attendance: AttendanceScreen,
+  vidyabay: VidyaBayScreen,
 };

@@ -24,6 +24,7 @@ Kinetic Bay designs and engineers technology around how an organisation actually
 - [Kinetic PMS](https://kineticbay.in/products/pms): Project management with task boards, Gantt charts, timesheets and dashboards.
 - [Kinetic CRM](https://kineticbay.in/products/crm): CRM with lead capture, automated follow-ups and WhatsApp readiness.
 - [Kinetic Attendance](https://kineticbay.in/products/attendance): Face recognition, biometric, RFID and GPS attendance that syncs into payroll.
+- [VidyaBay](https://kineticbay.in/products/vidyabay): School ERP and campus management — admissions, attendance, fees with online payments, exams and report cards, timetable, and a parent/student app.
 
 ## Key pages
 

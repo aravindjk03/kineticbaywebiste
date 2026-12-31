@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Mail, Linkedin, MapPin, Send, CheckCircle2, Clock, ShieldCheck, MessageSquare } from 'lucide-react';
+import { Mail, Linkedin, MapPin, Send, CheckCircle2, Clock, ShieldCheck, MessageSquare, Star } from 'lucide-react';
 import { ContactHero } from '../components/fx/HeroScenes';
 import Btn from '../components/Btn';
 import Reveal from '../components/Reveal';
@@ -134,6 +134,7 @@ export default function Contact() {
                   <li><a href={`mailto:${brand.email}`} className="flex items-center gap-3 text-ink hover:text-primary transition-colors"><Mail className="w-4 h-4 text-primary" />{brand.email}</a></li>
                   <li><a href={brand.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-ink hover:text-primary transition-colors"><Linkedin className="w-4 h-4 text-primary" />LinkedIn</a></li>
                   <li className="flex items-center gap-3 text-ink"><MapPin className="w-4 h-4 text-primary" />{brand.city}</li>
+                  <li><a href={brand.googleReviews} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-ink hover:text-primary transition-colors"><Star className="w-4 h-4 text-primary" />Read our Google reviews</a></li>
                 </ul>
               </div>
             </Reveal>
