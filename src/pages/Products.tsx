@@ -17,8 +17,8 @@ const deploy = [
 
 export default function Products() {
   useSeo(
-    'HRMS, VMS, PMS, CRM & Attendance Software | Kinetic Bay',
-    'Ready-to-deploy HRMS, visitor management, project management, CRM and smart attendance platforms, customised to your industry, workflows and branding.',
+    'HRMS, School ERP, CRM, VMS & PMS Software | Kinetic Bay',
+    'Ready-to-deploy HRMS, school ERP, visitor management, project management, CRM and attendance platforms, customised to your industry, workflows and brand.',
   );
 
   return (

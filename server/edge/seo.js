@@ -45,8 +45,8 @@ const PAGES = {
     'IoT for predictive maintenance, asset tracking, energy monitoring and smart buildings. Real-time visibility and fewer breakdowns across every site you operate.',
   ],
   '/products': [
-    'HRMS, VMS, PMS, CRM & Attendance Software | Kinetic Bay',
-    'Ready-to-deploy HRMS, visitor management, project management, CRM and smart attendance platforms, customised to your industry, workflows and branding.',
+    'HRMS, School ERP, CRM, VMS & PMS Software | Kinetic Bay',
+    'Ready-to-deploy HRMS, school ERP, visitor management, project management, CRM and attendance platforms, customised to your industry, workflows and brand.',
   ],
   '/products/hrms': [
     'HRMS Software with Payroll for India | Kinetic HRMS',
